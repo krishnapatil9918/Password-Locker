@@ -62,11 +62,11 @@ It allows users to:
 
 ## 📂 Project Structure
 
-password_locker/
-│
-├── password_locker.py # Main script
-├── service&passcode.txt # Stored encoded passwords
-└── README.md # Documentation
+    password_locker/
+    │
+    ├── password_locker.py # Main script
+    ├── service&passcode.txt # Stored encoded passwords
+    └── README.md # Documentation
 
 
 ---
